@@ -104,4 +104,4 @@ MyApp/
 ---
 
 ## 📧 Contact
-Developed by **Saharsh**.
+Developed by **Kazi Zawad Uddin**
