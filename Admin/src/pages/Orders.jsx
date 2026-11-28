@@ -65,7 +65,7 @@ const Orders = () => {
                         <div className="text-sm">{order.seller?.name}</div>
                         <div className="text-xs text-gray-400">{order.seller?.email}</div>
                       </td>
-                      <td className="p-4 font-medium">₹{order.item?.price}</td>
+                      <td className="p-4 font-medium">{order.item?.price} RMB</td>
                       <td className="p-4">
                         <span className={`px-3 py-1 rounded-full text-xs font-medium ${
                           order.status === 'COMPLETED' ? 'bg-green-100 text-green-700' :

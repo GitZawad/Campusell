@@ -209,7 +209,7 @@ const Items = () => {
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white px-3 py-1.5 rounded-lg text-sm font-bold border border-white/10">
-                        ₹{item.price.toLocaleString()}
+                        ¥{item.price.toLocaleString()}
                     </div>
                     <div className="absolute bottom-3 left-3 bg-white/90 dark:bg-black/60 backdrop-blur-md text-slate-900 dark:text-white px-2.5 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider border border-white/20">
                         {item.category}

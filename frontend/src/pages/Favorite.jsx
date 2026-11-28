@@ -71,7 +71,7 @@ const Favorite = () => {
                       <h2 className="text-sm md:text-lg font-bold text-text-primary line-clamp-1 mb-1">
                           {item.title}
                       </h2>
-                      <p className="text-emerald-600 font-bold text-base md:text-xl mb-2 md:mb-4">₹{item.price}</p>
+                      <p className="text-emerald-600 font-bold text-base md:text-xl mb-2 md:mb-4">¥{item.price}</p>
                       
                       <div className="mt-auto flex gap-1 md:gap-2">
                         <Link to={`/item/${item._id}`} className="flex-1 bg-gray-100 dark:bg-gray-800 text-gray-800 dark:text-white py-1.5 md:py-2 rounded-lg text-xs md:text-sm font-semibold flex items-center justify-center gap-1 md:gap-2 hover:bg-gray-200 dark:hover:bg-gray-700 transition">

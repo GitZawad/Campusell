@@ -167,7 +167,7 @@ const ItemDetail = () => {
 
                         <div className="flex items-baseline gap-2 mb-8 border-b border-slate-200 dark:border-white/10 pb-8">
                             <span className="text-5xl font-bold text-emerald-600 dark:text-emerald-400">
-                                ₹{item.price}
+                                ¥{item.price}
                             </span>
                         </div>
 

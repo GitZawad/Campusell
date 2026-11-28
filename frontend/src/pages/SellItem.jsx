@@ -118,7 +118,7 @@ const SellItem = () => {
               />
             </div>
             <div>
-              <label className="block text-text-primary font-medium mb-1">Price (₹)</label>
+              <label className="block text-text-primary font-medium mb-1">Price (¥)</label>
               <input
                 type="number"
                 name="price"

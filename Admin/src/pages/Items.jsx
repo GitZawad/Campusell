@@ -93,7 +93,7 @@ const Items = () => {
                         />
                       </td>
                       <td className="p-4 font-medium text-gray-900">{item.title}</td>
-                      <td className="p-4 text-gray-600">₹{item.price}</td>
+                      <td className="p-4 text-gray-600">{item.price} RMB</td>
                       <td className="p-4 text-gray-600">
                         <div className="text-sm">{item.seller?.name || 'Unknown'}</div>
                         <div className="text-xs text-gray-400">{item.seller?.email}</div>

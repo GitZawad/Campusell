@@ -236,10 +236,10 @@ const Navbar = () => {
 
           {/* Logo Area */}
           <Link to="/" className="flex items-center gap-2 group shrink-0">
-             <div className="w-8 h-8 bg-black dark:bg-white rounded-lg flex items-center justify-center text-white dark:text-black font-heading font-black text-lg">
-                 C
+             <div className="w-32 h-8  flex items-center justify-center dark:invert">
+                 <img src="\2a3e0975-0eff-4815-a2b2-e4c5b5bf1d7e.png" alt="" />
              </div>
-             <span className="hidden sm:block text-xl font-heading font-bold text-slate-900 dark:text-white tracking-tight">CampusMart</span>
+             {/* <span className="hidden sm:block text-xl font-heading font-bold text-slate-900 dark:text-white tracking-tight">CampusMart</span> */}
           </Link>
 
           {/* Desktop Navigation */}

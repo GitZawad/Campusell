@@ -292,7 +292,7 @@ const UserAccount = () => {
                                                 'bg-yellow-100 text-yellow-700'
                                             }`}>{order.status || "PENDING"}</span>
                                         </div>
-                                        <p className="text-emerald-600 font-bold mt-1">₹{order.item?.price}</p>
+                                        <p className="text-emerald-600 font-bold mt-1">¥{order.item?.price}</p>
                                         <div className="mt-2 text-sm text-text-secondary">
                                             <p className="line-clamp-1">Buyer: <span className="font-semibold text-text-primary">{order.buyer?.name}</span></p>
                                         </div>
@@ -368,7 +368,7 @@ const UserAccount = () => {
                                     <img src={item.images?.[0] || '/placeholder.png'} className="w-16 h-16 object-cover rounded-lg bg-gray-100 flex-shrink-0" />
                                     <div className="flex-1 min-w-0">
                                         <h3 className="font-bold text-text-primary line-clamp-1 text-base">{item.title}</h3>
-                                        <p className="text-emerald-600 font-bold">₹{item.price}</p>
+                                        <p className="text-emerald-600 font-bold">¥{item.price}</p>
                                     </div>
                                 </div>
                                 <div className="flex items-center gap-2 w-full md:w-auto">

@@ -391,7 +391,7 @@ const Home = () => {
                                 <div className="absolute bottom-0 left-0 right-0 p-4 translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
                                     <h3 className="text-white font-bold text-lg mb-1 truncate">{item.title}</h3>
                                     <div className="flex justify-between items-center">
-                                        <span className="text-emerald-400 font-mono font-bold">₹{item.price}</span>
+                                        <span className="text-emerald-400 font-mono font-bold">¥{item.price}</span>
                                         <span className="text-xs text-white/80 bg-white/10 px-2 py-1 rounded backdrop-blur-sm">
                                             {new Date(item.createdAt).toLocaleDateString()}
                                         </span>

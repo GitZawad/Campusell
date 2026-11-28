@@ -75,7 +75,7 @@ const Dashboard = () => {
             </div>
              <div>
                 <p className="text-gray-500">Total Revenue</p>
-                <p className="text-2xl font-bold">₹{stats.totalRevenue}</p>
+                <p className="text-2xl font-bold">{stats.totalRevenue} RMB</p>
             </div>
         </div>
       </div>

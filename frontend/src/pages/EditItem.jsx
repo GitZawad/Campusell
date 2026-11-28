@@ -138,7 +138,7 @@ const EditItem = () => {
                     <div className="grid grid-cols-2 gap-4">
                         {/* Price */}
                         <div>
-                            <label className="block text-text-primary font-semibold mb-2">Price (₹)</label>
+                            <label className="block text-text-primary font-semibold mb-2">Price (¥)</label>
                             <input
                                 type="number"
                                 name="price"

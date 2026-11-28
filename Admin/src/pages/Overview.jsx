@@ -56,7 +56,7 @@ const Overview = () => {
         />
         <StatCard 
           title="Total Revenue" 
-          value={`₹${stats?.totalRevenue || 0}`} 
+          value={`${stats?.totalRevenue || 0} RMB`} 
           icon={DollarSign} 
           color="bg-green-500" 
         />

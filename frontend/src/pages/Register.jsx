@@ -80,7 +80,7 @@ const Register = () => {
                         <input 
                             value={form.location.address} 
                             onChange={(e) => setForm({...form, location: { ...form.location, address: e.target.value }})}
-                            placeholder="Type City Name (e.g. Pune)" 
+                            placeholder="Type City Name (e.g. Beijing)" 
                             className="w-full bg-primary border border-border-color rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-emerald-500"
                         />
                         <div className="text-xs text-text-secondary mb-1">Mark your location on map:</div>

@@ -114,7 +114,7 @@ const OrderDetail = () => {
                             <img src={order.item?.images?.[0] || '/placeholder.png'} className="w-full h-full object-cover" />
                         </div>
                         <h3 className="font-bold text-lg text-text-primary uppercase tracking-tight">{order.item?.title}</h3>
-                        <p className="text-emerald-700 font-bold text-xl mt-1">₹{order.item?.price}</p>
+                        <p className="text-emerald-700 font-bold text-xl mt-1">¥{order.item?.price}</p>
                         
                         <div className="mt-4 space-y-2 text-sm">
                             <div className="flex justify-between">
