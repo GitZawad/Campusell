@@ -40,3 +40,4 @@ services:
 networks:
   app-network:
     driver: bridge
+# we did not use docker for the deployment. this file is for guide purposes and future interactions
